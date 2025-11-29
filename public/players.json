@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Virat Kohli",
+        "country": "India",
+        "allrounder": false,
+        "rating": 95,
+        "battingRole": "Top-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 2000000,
+        "image": "https://i.ibb.co.com/jkw73RQQ/images.webp"
+    },
+    {
+        "name": "Ben Stokes",
+        "country": "England",
+        "allrounder": true,
+        "rating": 90,
+        "battingRole": "Middle-order Batter",
+        "battingStyle": "Left-hand bat",
+        "price": 1800000,
+        "image": "https://i.ibb.co.com/VYCVnYcX/download.jpg"
+    },
+    {
+        "name": "Kane Williamson",
+        "country": "New Zealand",
+        "allrounder": false,
+        "rating": 88,
+        "battingRole": "Top-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 1500000,
+        "image": "https://i.ibb.co.com/0Vpd0mXP/65.jpg"
+    },
+    {
+        "name": "Shakib Al Hasan",
+        "country": "Bangladesh",
+        "allrounder": true,
+        "rating": 87,
+        "battingRole": "Middle-order Batter",
+        "battingStyle": "Left-hand bat",
+        "price": 1200000,
+        "image": "https://i.ibb.co.com/67N1DdFQ/download.jpg"
+    },
+    {
+        "name": "David Warner",
+        "country": "Australia",
+        "allrounder": false,
+        "rating": 85,
+        "battingRole": "Opener",
+        "battingStyle": "Left-hand bat",
+        "price": 1400000,
+        "image": "https://i.ibb.co.com/3yck7bjr/download.jpg"
+    },
+    {
+        "name": "Babar Azam",
+        "country": "Pakistan",
+        "allrounder": false,
+        "rating": 92,
+        "battingRole": "Top-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 1700000,
+        "image": "https://i.ibb.co.com/RRyYxxh/download.jpg"
+    },
+    {
+        "name": "Glenn Maxwell",
+        "country": "Australia",
+        "allrounder": true,
+        "rating": 84,
+        "battingRole": "Middle-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 1300000,
+        "image": "https://i.ibb.co.com/pBGwZTMX/licensed-image.webp"
+    },
+    {
+        "name": "Rashid Khan",
+        "country": "Afghanistan",
+        "allrounder": true,
+        "rating": 86,
+        "battingRole": "Lower-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 1250000,
+        "image": "https://i.ibb.co.com/bjkmXp0T/download.jpg"
+    },
+    {
+        "name": "Quinton de Kock",
+        "country": "South Africa",
+        "allrounder": false,
+        "rating": 83,
+        "battingRole": "Wicketkeeper Batter",
+        "battingStyle": "Left-hand bat",
+        "price": 1100000,
+        "image": "https://i.ibb.co.com/h5F9w0R/images.webp"
+    },
+    {
+        "name": "Steve Smith",
+        "country": "Australia",
+        "allrounder": false,
+        "rating": 89,
+        "battingRole": "Top-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 1600000,
+        "image": "https://i.ibb.co.com/rRCtvdVh/images.webp"
+    },
+    {
+        "name": "Hardik Pandya",
+        "country": "India",
+        "allrounder": true,
+        "rating": 85,
+        "battingRole": "Middle-order Batter",
+        "battingStyle": "Right-hand bat",
+        "price": 1450000,
+        "image": "https://i.ibb.co.com/rKHP9XDt/images.webp"
+    },
+    {
+        "name": "Jos Buttler",
+        "country": "England",
+        "allrounder": false,
+        "rating": 88,
+        "battingRole": "Wicketkeeper Opener",
+        "battingStyle": "Right-hand bat",
+        "price": 1550000,
+        "image": "https://i.ibb.co.com/sXZWBPP/images.webp"
+    }
+]
